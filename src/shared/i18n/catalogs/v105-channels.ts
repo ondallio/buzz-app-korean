@@ -132,12 +132,12 @@ export const ko: Record<keyof typeof en, string> = {
   "v105ch.members.dmCannotAdd": "이 DM에는 사람을 추가할 수 없습니다.",
   "v105ch.members.dmChoiceDescription":
     "기록을 포함하면 이전 메시지와 함께 이 DM에 추가됩니다.",
-  "v105ch.members.dmChoiceTitle": "{name}님을 추가할까요?",
+  "v105ch.members.dmChoiceTitle": "{name} 님을 추가할까요?",
   "v105ch.members.includeHistory": "기록 포함",
   "v105ch.members.notInDm": "이 DM에 없음",
   "v105ch.members.notYetAdded": "아직 추가되지 않음",
   "v105ch.members.peopleInDm": "{names}의 DM 참여가 완료되었습니다.",
-  "v105ch.members.personInOtherDm": "{name}님은 다른 DM에 있습니다.",
+  "v105ch.members.personInOtherDm": "{name} 님은 다른 DM에 있습니다.",
   "v105ch.members.profileNotInDm": "이 DM에 없음",
   "v105ch.members.refreshRoles":
     "다시 시도하기 전에 멤버와 역할을 새로 고치세요.",
@@ -147,12 +147,12 @@ export const ko: Record<keyof typeof en, string> = {
   "v105ch.members.startNewDm": "새 DM 시작",
   "v105ch.members.transfer": "소유권 이전",
   "v105ch.members.transferChannel":
-    "{name}님이 이 채널의 소유자가 되고 나는 관리자가 됩니다. 새 소유자는 내 역할을 바꾸거나, 나를 제거하거나, 채널을 삭제할 수 있습니다. 소유자만 나를 다시 소유자로 지정할 수 있습니다.",
+    "{name} 님이 이 채널의 소유자가 되고 나는 관리자가 됩니다. 새 소유자는 내 역할을 바꾸거나, 나를 제거하거나, 채널을 삭제할 수 있습니다. 소유자만 나를 다시 소유자로 지정할 수 있습니다.",
   "v105ch.members.transferChat":
-    "{name}님이 이 채팅의 소유자가 되고 나는 관리자가 됩니다. 새 소유자는 내 역할을 바꾸거나, 나를 제거하거나, 채팅을 삭제할 수 있습니다. 소유자만 나를 다시 소유자로 지정할 수 있습니다.",
+    "{name} 님이 이 채팅의 소유자가 되고 나는 관리자가 됩니다. 새 소유자는 내 역할을 바꾸거나, 나를 제거하거나, 채팅을 삭제할 수 있습니다. 소유자만 나를 다시 소유자로 지정할 수 있습니다.",
   "v105ch.members.transferRefusal":
     "소유권은 프로필을 설정한 사람에게만 넘길 수 있습니다.",
-  "v105ch.members.transferTitle": "{name}님에게 소유권을 이전할까요?",
+  "v105ch.members.transferTitle": "{name} 님에게 소유권을 이전할까요?",
   "v105ch.outbox.abandonAdminSetup": "관리자 설정 중단",
   "v105ch.outbox.abandonDescription":
     "채팅의 현재 역할은 그대로 유지됩니다. 계속하려면 시작 메시지를 다시 보내고, 만료되었다면 새 메시지를 보내세요.",

@@ -36,9 +36,9 @@ export const ko: Record<keyof typeof en, string> = {
   "agentCreate.edit": "{name} 편집",
   "agentCreate.create": "에이전트 만들기",
   "agentCreate.proposed":
-    "{requester}님이 변경을 제안했습니다. 저장하기 전에는 적용되지 않습니다.",
+    "{requester} 님이 변경을 제안했습니다. 저장하기 전에는 적용되지 않습니다.",
   "agentCreate.requested":
-    "{requester}님이 이 에이전트 생성을 요청했습니다. 만들기 전에 설정을 검토해 주세요.",
+    "{requester} 님이 이 에이전트 생성을 요청했습니다. 만들기 전에 설정을 검토해 주세요.",
   "agentCreate.fromCard":
     "에이전트 카드에서 가져왔습니다. 만들기 전에 설정을 검토해 주세요.",
   "agentCreate.backToSettings": "에이전트 설정으로 돌아가기",

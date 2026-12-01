@@ -1,4 +1,5 @@
 import { t, useLanguage } from "../../shared/i18n";
+import { ownedAccountActionLabel } from "../../shared/i18n/owned-labels";
 import { PluginUpdatesMenu } from "../PluginUpdates";
 import { formatPublicKey } from "../../shared/identity/public-key";
 import { usePresenceStatus } from "../../features/presence/react";
@@ -268,7 +269,7 @@ export function ProfileButton({
       <MenuIcon>{action.icon ?? <PlugIcon size={17} />}</MenuIcon>
       {action.key === "buzz.feedback/send" && action.title === "Send feedback"
         ? t("v1wf.feedback.title")
-        : action.title}
+        : ownedAccountActionLabel(action.key, action.title)}
     </MenuItem>
   );
   const accountLabel = useId();

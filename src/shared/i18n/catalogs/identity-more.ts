@@ -171,7 +171,7 @@ export const ko: Record<keyof typeof en, string> = {
   "identityMore.continueProfileHelp": "내 Buzz 프로필로 계속하세요.",
   "identityMore.foundKey": "계정에 연결된 키를 찾았습니다.",
   "identityMore.signedInAs": "{email} 계정으로 로그인했습니다",
-  "identityMore.continueProfile": "{name}님으로 계속, {key}",
+  "identityMore.continueProfile": "{name} 님으로 계속, {key}",
   "identityMore.continueSaved": "저장된 키, {key}",
   "identityMore.restoreUnavailable":
     "이 계정에서는 백업 복원을 사용할 수 없습니다. 계속하려면 비밀 키를 입력해 주세요.",

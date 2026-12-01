@@ -72,7 +72,7 @@ export const ko: Record<keyof typeof en, string> = {
   "huddleDiscussion.dismissError": "허들 오류 닫기",
   "huddleDiscussion.request": "허들 요청",
   "huddleDiscussion.openRequest": "허들 요청 열기",
-  "huddleDiscussion.calling": "{name}님이 통화를 요청했습니다",
+  "huddleDiscussion.calling": "{name} 님이 통화를 요청했습니다",
   "huddleDiscussion.someoneCalling": "누군가 통화를 요청했습니다",
   "huddleDiscussion.decline": "거절",
   "huddleDiscussion.connectingLabel": "허들에 연결 중",

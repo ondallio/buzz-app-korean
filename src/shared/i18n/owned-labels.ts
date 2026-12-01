@@ -92,6 +92,9 @@ const groups: Readonly<Record<string, OwnedLabel>> = {
 };
 
 /** Builderlab builds title some of the same settings cards differently. */
+const accountActions: Readonly<Record<string, OwnedLabel>> = {
+  "buzz.focus/focus": ["Focus", "navigation.focus"],
+};
 const builderlabSettings: Readonly<Record<string, OwnedLabel>> = {
   "buzz.pairing/mobile": ["Mobile app", "navigation.mobileApp"],
 };
@@ -113,6 +116,15 @@ export function ownedPageLabel(
   language = languagePreference(),
 ): string {
   return label(pages, key, title, language);
+}
+
+/** Profile menu account actions, matched like {@link ownedPageLabel}. */
+export function ownedAccountActionLabel(
+  key: string,
+  title: string,
+  language = languagePreference(),
+): string {
+  return label(accountActions, key, title, language);
 }
 
 /** Panel tab and header titles, matched like {@link ownedPageLabel}. */

@@ -174,8 +174,8 @@ export const ko: Record<keyof typeof en, string> = {
   "inbox.senderMore": "{names} 외 {count}명",
   "inbox.dmWith": "{name} 님과의 DM",
   "inbox.reactedAria":
-    "{sender}님이 내 메시지에 {reactions} 반응을 남겼습니다: {preview}",
-  "inbox.reactionCaption": "{sender}님의 반응 {reactions}",
+    "{sender} 님이 내 메시지에 {reactions} 반응을 남겼습니다: {preview}",
+  "inbox.reactionCaption": "{sender} 님의 반응 {reactions}",
   "inbox.inContext": "{context}에서",
   "inbox.justNow": "방금",
   "inbox.minuteOne": "{count}분 전",
