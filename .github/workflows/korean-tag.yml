@@ -43,7 +43,9 @@ jobs:
           TAG: ${{ steps.tag.outputs.created }}
         run: |
           if ! gh release view "$TAG" >/dev/null 2>&1; then
-            gh release create "$TAG" --verify-tag --draft --title "Buzz Korean ${TAG#korean-v}" --notes "Buzz 한글판 ${TAG#korean-v}"
+            version="${TAG#korean-v}"
+            notes="원본 [Buzz v${version}](https://github.com/block/buzz-app/releases/tag/v${version})에 한국어 번역을 입힌 **비공식 한글판**입니다. Block의 공식 배포판이 아닙니다."
+            gh release create "$TAG" --verify-tag --draft --title "Buzz Korean ${version} (비공식 한글판)" --notes "$notes"
           fi
       # Windows is built but kept off the release until Claude and Codex run there.
       - name: Build the Windows installer for the new tag
