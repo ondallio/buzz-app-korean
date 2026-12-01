@@ -15,6 +15,7 @@ import { afterEach, expect, it, vi } from "vitest";
 import type { AccountActionsService } from "../../features/account-actions/service";
 import type { Communities } from "../../features/communities/service";
 import { APPEARANCE_KEY, createAppearance } from "../../shared/theme/service";
+import { setLanguage } from "../../shared/i18n/language";
 import { ProfileButton } from "./ProfileButton";
 import * as communityApi from "../../features/communities/api";
 import { resetSharedTimeZones } from "../../features/profiles/share-time-zone";
@@ -1252,3 +1253,54 @@ it.each([
     else expect(item).not.toHaveTextContent("recommended");
   },
 );
+
+it("shows bundled profile menu actions in Korean", async () => {
+  setLanguage("ko");
+  try {
+    const user = userEvent.setup();
+    const profile = { profile: { name: "Fixture", picture: "" }, viewer: null };
+    const presence = { status: "online", preference: "auto", error: null };
+    const subscribe = () => () => {};
+    const connection = { status: "unavailable", session: undefined, scope: "" };
+    const communities = {
+      subscribe,
+      snapshot: () => profile,
+      presence: { subscribe, snapshot: () => presence },
+      relay: { subscribe, snapshot: () => connection },
+    } as unknown as Communities;
+    const action = (key: string, title: string) => ({
+      placement: "default",
+      key,
+      pluginId: key.split("/")[0],
+      title,
+      component: () => null,
+    });
+    const actions = [
+      action("buzz.focus/focus", "Focus"),
+      action("example.plugin/focus", "Focus"),
+    ];
+    const accountActions = {
+      subscribe: () => () => {},
+      snapshot: () => actions,
+    } as unknown as AccountActionsService;
+    render(
+      <ProfileButton
+        communities={communities}
+        accountActions={accountActions}
+        appearance={testAppearance}
+        settingsSelected={false}
+        onSettings={() => {}}
+      />,
+    );
+    await user.click(screen.getByRole("button", { name: "내 프로필" }));
+    const menu = await screen.findByRole("menu");
+    expect(
+      within(menu).getByRole("menuitem", { name: "집중 모드" }),
+    ).toBeInTheDocument();
+    expect(
+      within(menu).getByRole("menuitem", { name: "Focus" }),
+    ).toBeInTheDocument();
+  } finally {
+    setLanguage("en");
+  }
+});

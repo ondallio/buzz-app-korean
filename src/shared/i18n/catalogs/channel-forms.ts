@@ -473,8 +473,8 @@ export const ko: Record<keyof typeof en, string> = {
   "channelForms.access.channelDetail": "{name}의 채널 접근 권한, {detail}",
   "channelForms.access.manageName": "{name}의 멤버 관리",
   "channelForms.access.manageDetail": "{name}의 멤버 관리, {detail}",
-  "channelForms.access.ownerChat": "{name}님의 채팅",
-  "channelForms.access.ownerControl": "{label}, {name}님의 채팅",
+  "channelForms.access.ownerChat": "{name} 님의 채팅",
+  "channelForms.access.ownerControl": "{label}, {name} 님의 채팅",
   "channelForms.general.title": "기본 접근 권한",
   "channelForms.general.heading": "기본",
   "channelForms.general.anyRead": "커뮤니티의 모든 사용자가 읽을 수 있습니다.",
@@ -581,9 +581,9 @@ export const ko: Record<keyof typeof en, string> = {
     "멤버 목록을 불러오지 못했습니다. 다시 시도하세요.",
   "channelForms.members.namesFailed":
     "일부 이름을 불러오지 못했습니다. 공개 키로 멤버를 구분할 수 있습니다. 다시 시도하세요.",
-  "channelForms.members.personAdded": "{name}님을 추가했습니다.",
-  "channelForms.members.personInChannel": "{name}님이 채널에 참여했습니다.",
-  "channelForms.members.personInChat": "{name}님이 채팅에 참여했습니다.",
+  "channelForms.members.personAdded": "{name} 님을 추가했습니다.",
+  "channelForms.members.personInChannel": "{name} 님이 채널에 참여했습니다.",
+  "channelForms.members.personInChat": "{name} 님이 채팅에 참여했습니다.",
   "channelForms.members.peopleInChannel":
     "{names}의 채널 참여가 완료되었습니다.",
   "channelForms.members.peopleInChat": "{names}의 채팅 참여가 완료되었습니다.",

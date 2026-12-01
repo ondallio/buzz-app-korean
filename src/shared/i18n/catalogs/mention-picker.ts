@@ -196,7 +196,7 @@ export const ko: Record<keyof typeof en, string> = {
   "mentionPicker.outsideDm": "DM에 없음 · 알림을 받지 않음",
   "mentionPicker.outsideChannel": "채널에 없음",
   "mentionPicker.inHost": "{host}에 있음",
-  "mentionPicker.managedBy": "{name}님이 관리",
+  "mentionPicker.managedBy": "{name} 님이 관리",
   "mentionPicker.teamNameDetail": "{name} · {detail}",
   "mentionPicker.savedTeam": "저장된 팀 · 에이전트 {count}명",
   "mentionPicker.teamOutsideDm":

@@ -157,14 +157,14 @@ export const ko: Record<keyof typeof en, string> = {
   "notifications.payload.newMessage": "새 메시지",
   "notifications.payload.newCategory": "새 {category}",
   "notifications.payload.mentionChannel":
-    "{sender}님이 #{channel} 채널에서 나를 언급했습니다",
+    "{sender} 님이 #{channel} 채널에서 나를 언급했습니다",
   "notifications.payload.mentionDm":
-    "{sender}님이 다이렉트 메시지에서 나를 언급했습니다",
-  "notifications.payload.direct": "{sender}님이 다이렉트 메시지를 보냈습니다",
+    "{sender} 님이 다이렉트 메시지에서 나를 언급했습니다",
+  "notifications.payload.direct": "{sender} 님이 다이렉트 메시지를 보냈습니다",
   "notifications.payload.replyChannel":
-    "{sender}님이 #{channel} 채널에서 답글을 남겼습니다",
+    "{sender} 님이 #{channel} 채널에서 답글을 남겼습니다",
   "notifications.payload.replyDm":
-    "{sender}님이 다이렉트 메시지에서 답글을 남겼습니다",
+    "{sender} 님이 다이렉트 메시지에서 답글을 남겼습니다",
   "notifications.payload.workflowMentionChannel":
     "워크플로 · 소유자 {owner}: #{channel} 채널에서 나를 언급했습니다",
   "notifications.payload.workflowMentionDm":

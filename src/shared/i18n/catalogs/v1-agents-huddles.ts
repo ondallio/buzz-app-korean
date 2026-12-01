@@ -711,7 +711,7 @@ export const ko: Record<keyof typeof en, string> = {
     "{name} 님은 에이전트 목록에 남고 대화는 DM에 남습니다. 체크인은 중단됩니다. 메모리 규칙과 비공개 채널은 유지되며, 에이전트가 실행되는 기기의 이전 베스티 탭에서 끌 수 있습니다.",
   "v1agent.bestie.remove": "베스티 지정 해제",
   "v1agent.team.proposed":
-    "{requester}님이 이 변경 사항을 제안했습니다. 저장하기 전까지는 아무것도 바뀌지 않습니다.",
+    "{requester} 님이 이 변경 사항을 제안했습니다. 저장하기 전까지는 아무것도 바뀌지 않습니다.",
   "v1agent.team.newLost": "새 팀이 사라집니다.",
   "v1agent.team.thisTeam": "이 팀",
   "v1agent.external.title": "외부 앱",

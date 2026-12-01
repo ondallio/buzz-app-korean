@@ -352,7 +352,7 @@ export const ko: Record<keyof typeof en, string> = {
   "messages.thread.failed": "스레드를 불러오지 못했습니다.",
   "messages.thread.unknownAuthor": "알 수 없는 작성자",
   "messages.thread.reply": "스레드에 답글 작성",
-  "messages.thread.replyTo": "{name}님에게 스레드 답글 작성",
+  "messages.thread.replyTo": "{name} 님에게 스레드 답글 작성",
   "messages.thread.unread": "확인 가능한 답글 중 새 답글 {count}개",
   "messages.thread.earlierUnavailable":
     "불러온 기록에서 이전 답글을 확인할 수 없습니다.",
@@ -375,7 +375,7 @@ export const ko: Record<keyof typeof en, string> = {
   "messages.thread.selectedUnavailable": "선택한 메시지를 확인할 수 없습니다.",
   "messages.thread.targetGone": "답글 대상은 더 이상 확인할 수 없습니다.",
   "messages.thread.cancelTarget": "답글 대상 취소",
-  "messages.thread.replyingTo": "{name}님에게 답글 작성 중",
+  "messages.thread.replyingTo": "{name} 님에게 답글 작성 중",
   "messages.thread.loading": "스레드 불러오는 중…",
   "messages.reply.one": "답글 {count}개",
   "messages.reply.many": "답글 {count}개",

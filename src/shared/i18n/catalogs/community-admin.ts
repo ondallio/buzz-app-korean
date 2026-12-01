@@ -105,9 +105,9 @@ export const ko: Record<keyof typeof en, string> = {
   "communityAdmin.demote": "멤버로 변경",
   "communityAdmin.remove": "제거",
   "communityAdmin.noMatch": "일치하는 멤버가 없습니다.",
-  "communityAdmin.confirm.promote": "{name}님을 관리자로 변경할까요?",
-  "communityAdmin.confirm.demote": "{name}님을 멤버로 변경할까요?",
-  "communityAdmin.confirm.remove": "{name}님을 제거할까요?",
+  "communityAdmin.confirm.promote": "{name} 님을 관리자로 변경할까요?",
+  "communityAdmin.confirm.demote": "{name} 님을 멤버로 변경할까요?",
+  "communityAdmin.confirm.remove": "{name} 님을 제거할까요?",
   "communityAdmin.removeHelp":
     "다시 초대받기 전까지 이 커뮤니티에 접근할 수 없게 됩니다.",
   "communityAdmin.promoteHelp":

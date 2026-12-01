@@ -139,7 +139,7 @@ export const ko: Record<keyof typeof en, string> = {
   "v105msg.forward.twoPeople": "{first}, {second}",
   "v105msg.forwarded.badge": "전달됨",
   "v105msg.forwarded.directMessage": "다이렉트 메시지",
-  "v105msg.forwarded.label": "{name}님이 보낸 전달된 메시지, {time}",
+  "v105msg.forwarded.label": "{name} 님이 보낸 전달된 메시지, {time}",
   "v105msg.forwarded.originalUnavailable": "원본을 사용할 수 없음",
   "v105msg.forwarded.privateConversation": "비공개 대화",
   "v105msg.forwarded.showFull": "전체 메시지 보기",
