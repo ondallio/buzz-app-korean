@@ -11,7 +11,9 @@
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --radius: 22px;
-  font-family: "Apple SD Gothic Neo", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family:
+    "Apple SD Gothic Neo", "Pretendard", -apple-system, BlinkMacSystemFont,
+    sans-serif;
 }
 
 * {
@@ -63,12 +65,6 @@ p {
   margin: 0;
 }
 
-h1,
-h2,
-.onboarding-card h2 {
-  word-break: keep-all;
-}
-
 h1 {
   font-size: 32px;
   letter-spacing: -0.04em;
@@ -76,6 +72,11 @@ h1 {
 
 h2 {
   font-size: 18px;
+}
+
+h1,
+h2 {
+  word-break: keep-all;
 }
 
 .icon-btn,
@@ -269,10 +270,6 @@ section {
   padding: 18px 4px;
 }
 
-.hidden {
-  display: none !important;
-}
-
 .sheet,
 .onboarding {
   position: fixed;
@@ -403,4 +400,8 @@ section {
   body {
     background: #0b0d11;
   }
+}
+
+.hidden {
+  display: none;
 }

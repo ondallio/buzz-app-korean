@@ -159,7 +159,9 @@ function loadSelected() {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return BOTS.filter((bot) => bot.defaultOn).map((bot) => bot.id);
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed.filter((id) => BOTS.some((bot) => bot.id === id)) : [];
+    return Array.isArray(parsed)
+      ? parsed.filter((id) => BOTS.some((bot) => bot.id === id))
+      : [];
   } catch {
     return BOTS.filter((bot) => bot.defaultOn).map((bot) => bot.id);
   }
@@ -186,7 +188,7 @@ function renderFilters() {
     (filter) =>
       `<button class="chip" type="button" role="tab" data-filter="${filter.id}" aria-selected="${
         state.filter === filter.id
-      }">${filter.label}</button>`
+      }">${filter.label}</button>`,
   ).join("");
 }
 
@@ -229,7 +231,8 @@ function render() {
     els.emptyMine.textContent = "조건에 맞는 내 봇이 없습니다.";
     els.emptyMine.classList.remove("hidden");
   } else if (mine.length === 0) {
-    els.emptyMine.textContent = "아직 고른 봇이 없습니다. 아래에서 아이폰에 있는 봇을 추가하세요.";
+    els.emptyMine.textContent =
+      "아직 고른 봇이 없습니다. 아래에서 아이폰에 있는 봇을 추가하세요.";
     els.emptyMine.classList.remove("hidden");
   } else {
     els.emptyMine.classList.add("hidden");
@@ -283,7 +286,7 @@ function showPicker() {
             <span>${bot.blurb}</span>
           </div>
         </label>
-      `
+      `,
       ).join("")}
     </div>
     <div class="sheet-actions" style="margin-top:14px">
@@ -321,7 +324,7 @@ function renderOnboarding() {
           <span>${bot.blurb}</span>
         </div>
       </label>
-    `
+    `,
   ).join("");
 }
 
@@ -398,9 +401,9 @@ els.editBots.addEventListener("click", showPicker);
 els.openSettings.addEventListener("click", showSettings);
 
 els.finishOnboarding.addEventListener("click", () => {
-  const picked = [...els.onboardingList.querySelectorAll("[data-onboard]:checked")].map(
-    (input) => input.dataset.onboard
-  );
+  const picked = [
+    ...els.onboardingList.querySelectorAll("[data-onboard]:checked"),
+  ].map((input) => input.dataset.onboard);
   state.selected = picked;
   saveSelected();
   localStorage.setItem(ONBOARD_KEY, "1");
